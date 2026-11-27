@@ -1,13 +1,14 @@
 [project]
 name = "pyromod"
-version = "3.1.5"
+version = "3.1.6"
 description = "A monkeypatcher add-on for Pyrogram that does conversation handling"
 authors = [
     { name = "Pauxis", email = "pauxiscezar@gmail.com" }
 ]
-dependencies = [
-    "pyrogram >= 1.0"
-]
+# pyromod needs a Pyrogram-compatible backend at runtime, but intentionally
+# does not install one: any fork exposing the `pyrogram` import namespace
+# (Pyrogram, Pyrofork, Kurigram, PyroTGFork, ...) can be installed separately.
+dependencies = []
 readme = "README.md"
 requires-python = ">= 3.8"
 
