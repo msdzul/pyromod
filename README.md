@@ -98,23 +98,20 @@ keyboard = ikb([
 
 ## Installation
 
-To get started with pyromod, you can install it using pip:
+This fork is not published on PyPI. pyromod requires a Pyrogram-compatible backend, but does not install one
+automatically. Install the backend you want first:
 
 ```bash
-pip install pyromod
+pip install pyrofork   # or kurigram, pyrotgfork, or pyrogram
 ```
 
-Or poetry:
+Then install this repository in editable mode:
 
 ```bash
-poetry add pyromod
+pip install -e .
 ```
 
-Or rye:
-
-```bash
-rye add pyromod
-```
+Do not install more than one backend in the same environment: all of them provide the same `pyrogram` package.
 
 ## Initialization
 
@@ -150,6 +147,11 @@ This project may include snippets of Pyrogram code
 - Pyrogram - Telegram MTProto API Client Library for Python. Copyright (C) 2017-2023
   Dan <<https://github.com/delivrance>>
 
-Licensed under the terms of the [GNU Lesser General Public License v3 or later (LGPLv3+)](COPYING.lesser)
+pyromod is licensed under the [GNU General Public License v3 or later (GPLv3+)](COPYING).
+
+The [GNU Lesser General Public License v3 or later (LGPLv3+)](COPYING.lesser) applies to portions derived from
+Pyrogram, as noted in the attribution above.
+
+This repository is a modified fork of pyromod; see [NOTICE](NOTICE) for the modification notice.
 
 

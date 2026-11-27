@@ -15,3 +15,19 @@ GNU General Public License for more details.
 
 You should have received a copy of the GNU General Public License
 along with pyromod.  If not, see <https://www.gnu.org/licenses/>.
+
+--------------------------------------------------------------------------
+Modification notice
+
+This repository is a modified fork of pyromod
+(https://github.com/usernein/pyromod), based on commit faf1a6a.
+
+Modified on 2026-11-28 by msdzul (https://github.com/msdzul).
+
+Changes:
+- restored the Client base class so pyromod imports correctly with
+  Pyrogram 2.x and compatible forks
+- removed the hard dependency on the archived Pyrogram distribution,
+  allowing any Pyrogram-compatible backend that provides the `pyrogram`
+  import namespace to be installed separately
+- added this modification notice and clarified the license information
